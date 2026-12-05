@@ -1,3 +1,4 @@
+//spi slave
 `include "timescale.v"
 module spi_slave  (sck,
                    cs,
