@@ -1,3 +1,5 @@
+// Configuration macros and register definitions
+// for the SPI controller.
 // Number of bits used for devider register. If used in system with
 // low frequency of system clock this can be reduced.
 // Use SPI_DIVIDER_LEN for fine tuning theexact number.
