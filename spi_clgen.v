@@ -1,3 +1,5 @@
+// Generates the programmable SPI serial clock
+// using the configured clock divider.
 `include "spi_defines.v"
 `include "timescale.v"
 
