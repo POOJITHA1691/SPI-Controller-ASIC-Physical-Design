@@ -1,3 +1,6 @@
+// Top-level SPI master controller integrating
+// the Wishbone interface, clock generator,
+// shift register and control logic.
 `include "spi_defines.v"
 `include "timescale.v"
 
