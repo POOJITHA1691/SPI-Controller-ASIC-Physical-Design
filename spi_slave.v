@@ -1,21 +1,3 @@
-/***********************************************************************
-  ----------------------------------------------------------------------
-  MAVEN SILICON CONFIDENTIAL  -  This is an unpublished, proprietary work of 
-  Maven Silicon Softech Pvt. Ltd., Bangalore, and is fully protected under 
-  copyright and trade secret laws. 
-  You may not view, use, disclose, copy, or distribute this file or any 
-  information contained herein except pursuant to a valid written license 
-  from Maven Silicon Softech Pvt. Ltd., Bangalore
-  -----------------------------------------------------------------------
-  Project Name : SPI Controller 
-  Module Name  : spi_slave 
-  Type         : SystemVerilog Module
-  Description  : SPI Slave 
-  Author       : Sushil Kumar
-  Company      : Maven Silicon Softech Pvt. Ltd.
-  Date         : Feb 4, 2009
-  Version      : 1.0
-*********************************************************************/
 `include "timescale.v"
 module spi_slave  (sck,
                    cs,
