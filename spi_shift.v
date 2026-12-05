@@ -1,3 +1,5 @@
+// Handles serial data transmission and reception
+// through the SPI shift register.
 `include "spi_defines.v"
 `include "timescale.v"
 
